@@ -16,6 +16,7 @@ int main(void) {
         printf("No se pudo crear un logger\n\n");
         return 0;
     }
+    
     log_info(logger, "Iniciando programa...");
 
     config = iniciar_config();
@@ -46,7 +47,7 @@ t_log *iniciar_logger(void) {
 }
 
 t_config *iniciar_config(void) {
-    return config_create("../cliente.config");
+    return config_create("../client.config");
 }
 
 void paquete(int conexion) {

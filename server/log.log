@@ -1,2 +1,7 @@
 [INFO] 19:31:11:322 Servidor/(62515:62515): Servidor listo para recibir al cliente
 [INFO] 19:39:52:812 Servidor/(64181:64181): Servidor listo para recibir al cliente
+[INFO] 20:04:29:337 Servidor/(67929:67929): Servidor listo para recibir al cliente
+[INFO] 20:04:39:506 Servidor/(67929:67929): Se conecto un cliente!
+[ERROR] 20:05:12:734 Servidor/(67929:67929): el cliente se desconecto. Terminando servidor
+[INFO] 20:05:18:871 Servidor/(68423:68423): Servidor listo para recibir al cliente
+[INFO] 20:05:24:577 Servidor/(68423:68423): Se conecto un cliente!

@@ -1,7 +1,9 @@
 #include "client.h"
 #include<readline/readline.h>
 
-int main(void) {
+int main(int argc,char** argv) {
+
+    char* config_path = argv[1];
 
     int conexion;
     char *ip;
@@ -19,8 +21,9 @@ int main(void) {
     
     log_info(logger, "Iniciando programa...");
 
-    config = iniciar_config();
+    config = iniciar_config(config_path);
     if (config == NULL) {
+        printf("No se pudo crear un config\n\n");
         log_error(logger, "No se pudo crear un config");
         return 0;
     }
@@ -46,8 +49,8 @@ t_log *iniciar_logger(void) {
     return log_create("tp0.log", "Client", false, LOG_LEVEL_INFO);
 }
 
-t_config *iniciar_config(void) {
-    return config_create("../client.config");
+t_config *iniciar_config(char* config_path) {
+    return config_create(config_path);
 }
 
 void paquete(int conexion) {
